@@ -1,0 +1,8 @@
+baseURL="https://photon-one-post.pages.dev/"
+title="Photon One Post — Smart Home Technology"
+languageCode="en-us"
+[params]
+description="Connected homes, energy monitoring and home automation — independent guides, comparisons and tools."
+accent="#ffb300"
+[markup.goldmark.renderer]
+unsafe=true
